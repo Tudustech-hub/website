@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-17T22:10:52.887Z",
+  "synced_at": "2026-12-17T22:36:41.023Z",
   "user": {
     "login": "Tudustech-hub",
     "name": "Tudustech",
@@ -34,6 +34,19 @@
       "archived": false,
       "pushed_at": "2026-12-11T07:39:26Z",
       "updated_at": "2026-12-09T07:33:40Z"
+    },
+    {
+      "name": "website",
+      "html_url": "https://github.com/Tudustech-hub/website",
+      "description": "",
+      "language": "HTML",
+      "stars": 0,
+      "forks": 0,
+      "homepage": "",
+      "topics": [],
+      "archived": false,
+      "pushed_at": "2026-12-17T22:36:08Z",
+      "updated_at": "2026-08-28T11:40:24Z"
     },
     {
       "name": "Autorestudio",
@@ -129,19 +142,6 @@
       "archived": false,
       "pushed_at": "2026-08-30T21:00:50Z",
       "updated_at": "2026-08-30T21:01:15Z"
-    },
-    {
-      "name": "website",
-      "html_url": "https://github.com/Tudustech-hub/website",
-      "description": "",
-      "language": "HTML",
-      "stars": 0,
-      "forks": 0,
-      "homepage": "",
-      "topics": [],
-      "archived": false,
-      "pushed_at": "2026-08-28T11:38:30Z",
-      "updated_at": "2026-08-28T11:40:24Z"
     },
     {
       "name": "classdeck-legal",

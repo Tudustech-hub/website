@@ -1,240 +1,310 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light" data-seed="violet">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ClassDeck — Tudustech</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<style>
-  :root{
-    --color-electric-violet:#1100ff;
-    --color-ink-violet:#19154e;
-    --color-press-black:#0a0a0a;
-    --color-carbon:#000000;
-    --color-paper-white:#ffffff;
-    --color-newsprint:#f3f3f3;
-    --color-graphite:#666666;
-    --color-slate:#333333;
-    --color-ash:#b3b3b3;
-
-    --font-display:'Cormorant Garamond', serif;
-    --font-inter:'Inter', ui-sans-serif, system-ui, sans-serif;
-
-    --radius-nav:8px;
-    --radius-tags:40px;
-    --radius-cards:16px;
-    --radius-buttons:8px;
-
-    --shadow-subtle: rgba(0,0,0,0.1) 0px 1px 1px 0px, rgba(0,0,0,0.05) 0px 2px 4px 0px;
-  }
-  *{margin:0;padding:0;box-sizing:border-box;}
-  body{
-    background:var(--color-paper-white);
-    color:var(--color-press-black);
-    font-family:var(--font-inter);
-    -webkit-font-smoothing:antialiased;
-  }
-  a{color:inherit;text-decoration:none;}
-  ::selection{background:var(--color-electric-violet);color:#fff;}
-
-  .wrap{max-width:800px;margin:0 auto;padding:0 24px;}
-
-  nav{
-    background:var(--color-paper-white);
-    border-bottom:1px solid var(--color-carbon);
-    height:56px;
-    display:flex;
-    align-items:center;
-  }
-  .nav-inner{
-    max-width:1200px;margin:0 auto;padding:0 24px;
-    width:100%;
-    display:flex;align-items:center;justify-content:space-between;
-  }
-  .wordmark{
-    font-family:var(--font-display);
-    font-style:italic;
-    font-weight:500;
-    font-size:20px;
-  }
-  .wordmark span{color:var(--color-electric-violet);}
-  .back-link{
-    font-size:14px;
-    font-weight:600;
-    color:#fff;
-    background:var(--color-electric-violet);
-    padding:8px 16px;
-    border-radius:var(--radius-buttons);
-  }
-  .nav-links{display:flex;align-items:center;gap:10px;}
-  .discord-link{
-    font-size:14px;
-    font-weight:500;
-    color:var(--color-press-black);
-    border:1px solid var(--color-ink-violet);
-    padding:7px 14px;
-    border-radius:var(--radius-buttons);
-  }
-
-  header{padding:64px 0 40px;}
-  .eyebrow{
-    display:flex;
-    align-items:center;
-    gap:10px;
-    font-size:11px;
-    letter-spacing:0.11px;
-    text-transform:uppercase;
-    color:var(--color-graphite);
-    font-weight:500;
-    margin-bottom:22px;
-  }
-  .status-pill{
-    font-size:11px;
-    font-weight:600;
-    color:var(--color-electric-violet);
-    background:var(--color-newsprint);
-    padding:4px 12px;
-    border-radius:var(--radius-tags);
-    text-transform:none;
-    letter-spacing:0;
-  }
-  h1{
-    font-family:var(--font-display);
-    font-weight:300;
-    font-size:clamp(44px,8vw,68px);
-    line-height:1.08;
-    letter-spacing:-1.2px;
-  }
-  .tagline{
-    font-size:18px;
-    line-height:1.4;
-    letter-spacing:-0.18px;
-    color:var(--color-graphite);
-    margin-top:18px;
-    max-width:520px;
-  }
-  .stack{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px;}
-  .stack span{
-    font-size:11px;
-    font-weight:500;
-    color:var(--color-press-black);
-    background:var(--color-newsprint);
-    padding:5px 12px;
-    border-radius:var(--radius-tags);
-  }
-
-  .section{padding:44px 0;border-top:1px solid var(--color-carbon);}
-  .section-title{
-    font-family:var(--font-display);
-    font-weight:400;
-    font-size:26px;
-    letter-spacing:-0.4px;
-    margin-bottom:20px;
-  }
-  .body-text{
-    font-size:16px;
-    line-height:1.6;
-    letter-spacing:-0.16px;
-    color:var(--color-slate);
-    max-width:600px;
-  }
-  .body-text + .body-text{margin-top:14px;}
-
-  .feature-grid{
-    display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
-    gap:14px;
-    margin-top:24px;
-  }
-  .feature-card{
-    border:1px solid var(--color-carbon);
-    border-radius:var(--radius-cards);
-    padding:20px;
-  }
-  .feature-card h3{
-    font-family:var(--font-display);
-    font-weight:500;
-    font-size:20px;
-    margin-bottom:8px;
-  }
-  .feature-card p{
-    font-size:14px;
-    line-height:1.5;
-    color:var(--color-graphite);
-  }
-
-  footer{
-    padding:32px 0 56px;
-    font-size:11px;
-    letter-spacing:0.11px;
-    color:var(--color-graphite);
-    display:flex;
-    justify-content:space-between;
-    flex-wrap:wrap;
-    gap:10px;
-    border-top:1px solid var(--color-carbon);
-  }
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>ClassDeck — Tudustech</title>
+  <meta name="description" content="ClassDeck is a student productivity app for classes, deadlines, focus mode and a pomodoro timer that looks nice. Built by Tudustech.">
+  <meta name="theme-color" content="#fcf8ff" id="metaTheme">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wght@8..144,300..800&family=Roboto:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="../assets/theme.js"></script>
+  <link rel="stylesheet" href="../assets/tokens.css">
+  <link rel="stylesheet" href="../assets/styles.css">
+  <script src="../assets/app.js" defer></script>
 </head>
-<body>
+<body data-page="app" data-base="../">
 
-<nav>
-  <div class="nav-inner">
-    <a href="../index.html" class="wordmark">tudus<span>tech</span></a>
-    <div class="nav-links">
-      <a href="https://discord.gg/QfGAMFuEYp" class="discord-link">Discord</a>
-      <a href="../index.html" class="back-link">← All apps</a>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<svg class="sprite" aria-hidden="true" focusable="false" width="0" height="0">
+  <symbol id="i-sparkle" viewBox="0 0 64 64"><path fill="currentColor" d="M32 10c2.4 0 4.1 7.9 5.6 11.2 1.9 4.3 4.3 6.2 8.4 8 3.6 1.6 10 3.5 10 5.5s-6.4 3.9-10 5.5c-4.1 1.9-6.5 3.7-8.4 8-1.5 3.3-3.2 11.2-5.6 11.2s-4.1-7.9-5.6-11.2c-1.9-4.3-4.3-6.1-8.4-8C14.4 38.6 8 36.7 8 34.7s6.4-3.9 10-5.5c4.1-1.9 6.5-3.7 8.4-8C27.9 17.9 29.6 10 32 10Z"/></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 10.8 12 3.8l8.5 7V19a1.5 1.5 0 0 1-1.5 1.5h-4v-6h-6v6H5A1.5 1.5 0 0 1 3.5 19z"/></g></symbol>
+  <symbol id="i-apps" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3.5" y="3.5" width="7" height="7" rx="2"/><rect x="13.5" y="3.5" width="7" height="7" rx="2"/><rect x="3.5" y="13.5" width="7" height="7" rx="2"/><rect x="13.5" y="13.5" width="7" height="7" rx="2"/></g></symbol>
+  <symbol id="i-code" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m8.5 7.5-4.5 4.5 4.5 4.5M15.5 7.5l4.5 4.5-4.5 4.5M13.5 4.5l-3 15"/></g></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></g></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></g></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 14.2A8.6 8.6 0 0 1 9.8 3.5 8.6 8.6 0 1 0 20.5 14.2Z"/></g></symbol>
+  <symbol id="i-palette" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5a8.5 8.5 0 1 0 0 17h1.4a1.9 1.9 0 0 0 1.2-3.3 1.9 1.9 0 0 1 1.2-3.3h2.1a2.6 2.6 0 0 0 2.6-2.6A8.5 8.5 0 0 0 12 3.5Z"/><circle cx="7.9" cy="11.3" r="1" fill="currentColor" stroke="none"/><circle cx="10.5" cy="7.8" r="1" fill="currentColor" stroke="none"/><circle cx="15" cy="7.9" r="1" fill="currentColor" stroke="none"/><circle cx="17.2" cy="11.1" r="1" fill="currentColor" stroke="none"/></g></symbol>
+  <symbol id="i-arrow-ur" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></g></symbol>
+  <symbol id="i-arrow-r" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12h15M13.5 6l6 6-6 6"/></g></symbol>
+  <symbol id="i-arrow-l" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M19.5 12h-15M10.5 6l-6 6 6 6"/></g></symbol>
+  <symbol id="i-arrow-u" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19.5v-15M6 10.5l6-6 6 6"/></g></symbol>
+  <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56v-2.17c-3.2.7-3.87-1.36-3.87-1.36-.53-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.68.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></symbol>
+  <symbol id="i-discord" viewBox="0 0 24 24"><path fill="currentColor" d="M20.317 4.37a19.79 19.79 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028 14.09 14.09 0 0 0 1.226-1.994.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.331c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M10.5 5.5h3"/></g></symbol>
+  <symbol id="i-calendar" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15.5" rx="3"/><path d="M3.5 9.5h17M8 3v4M16 3v4"/></g></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5 9.5 17.5 19.5 6.5"/></g></symbol>
+  <symbol id="i-target" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r=".9" fill="currentColor"/></g></symbol>
+  <symbol id="i-timer" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13.5" r="7.5"/><path d="M12 9.5v4l2.6 1.8M9.5 2.5h5M12 2.5V6"/></g></symbol>
+  <symbol id="i-sync" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 4v5h-5M4 20v-5h5"/><path d="M6.5 9.5A8 8 0 0 1 20 8.6M17.5 14.5A8 8 0 0 1 4 15.4"/></g></symbol>
+</svg>
+
+<div class="wallpaper" aria-hidden="true">
+  <span class="wallpaper-blob wallpaper-blob--one"></span>
+  <span class="wallpaper-blob wallpaper-blob--two"></span>
+</div>
+
+<aside class="sidebar" aria-label="Site navigation">
+  <a class="brand" href="../index.html" aria-label="Tudustech home">
+    <span class="brand-mark"><svg aria-hidden="true"><use href="#i-sparkle"/></svg></span>
+    <span class="brand-name">tudus<span>tech</span></span>
+  </a>
+
+  <div class="side-identity">
+    <span class="avatar-ring"><img src="../assets/github-avatar.jpg" alt="Tudustech GitHub profile picture" width="48" height="48" data-avatar></span>
+    <div class="identity-text">
+      <p class="identity-name" data-github-name>Tudustech</p>
+      <p class="identity-handle"><span class="sync-dot"></span>@<span data-github-login>Tudustech-hub</span></p>
     </div>
   </div>
-</nav>
 
-<div class="wrap">
-  <header>
-    <div class="eyebrow">
-      Apps / ClassDeck
-      <span class="status-pill">in progress</span>
+  <nav class="side-nav" aria-label="Page sections">
+    <a class="nav-item is-active" href="#overview" data-nav="overview" aria-current="location"><svg class="icon" aria-hidden="true"><use href="#i-home"/></svg><span>Overview</span></a>
+    <a class="nav-item" href="#inside" data-nav="inside"><svg class="icon" aria-hidden="true"><use href="#i-apps"/></svg><span>What's inside</span></a>
+    <a class="nav-item" href="#status" data-nav="status"><svg class="icon" aria-hidden="true"><use href="#i-code"/></svg><span>Status</span></a>
+    <a class="nav-item" href="../index.html#apps"><svg class="icon" aria-hidden="true"><use href="#i-arrow-l"/></svg><span>All apps</span></a>
+    <a class="nav-item" href="../index.html#contact"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg><span>Contact</span></a>
+  </nav>
+
+  <section class="wave-card" id="waveCard" aria-label="Page reading progress">
+    <div class="wave-card-top">
+      <span class="overline">Reading progress</span>
+      <span class="wave-pct"><b id="wavePct">0</b><span>%</span></span>
     </div>
-    <h1>ClassDeck</h1>
-    <p class="tagline">A student productivity app built around the things that actually eat your time: classes, deadlines, and the discipline to sit down and focus.</p>
-  </header>
-
-  <section class="section">
-    <div class="section-title">About</div>
-    <p class="body-text">ClassDeck started as an answer to a simple problem — school apps are either bloated with features nobody uses, or so bare they don't help at all. It's built around four things: your class schedule, your deadlines, a focus mode for when you need to actually get work done, and a pomodoro timer that doesn't look like it was designed in 2012.</p>
+    <div class="wave-stage" aria-hidden="true">
+      <div class="wave-water" id="waveWater">
+        <div class="wave-svg-wrap wave-svg-wrap--back">
+          <svg viewBox="0 0 440 24" preserveAspectRatio="none"><path fill="currentColor" d="M0 14C18.33 4 36.67 4 55 14C73.33 24 91.67 24 110 14C128.33 4 146.67 4 165 14C183.33 24 201.67 24 220 14C238.33 4 256.67 4 275 14C293.33 24 311.67 24 330 14C348.33 4 366.67 4 385 14C403.33 24 421.67 24 440 14V24H0Z"/></svg>
+          <svg viewBox="0 0 440 24" preserveAspectRatio="none"><path fill="currentColor" d="M0 14C18.33 4 36.67 4 55 14C73.33 24 91.67 24 110 14C128.33 4 146.67 4 165 14C183.33 24 201.67 24 220 14C238.33 4 256.67 4 275 14C293.33 24 311.67 24 330 14C348.33 4 366.67 4 385 14C403.33 24 421.67 24 440 14V24H0Z"/></svg>
+        </div>
+        <div class="wave-svg-wrap wave-svg-wrap--front">
+          <svg viewBox="0 0 440 24" preserveAspectRatio="none"><defs><linearGradient id="waveGrad" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="var(--md-sys-color-primary)"/><stop offset="1" stop-color="var(--md-sys-color-tertiary)"/></linearGradient></defs><path fill="url(#waveGrad)" d="M0 14C18.33 4 36.67 4 55 14C73.33 24 91.67 24 110 14C128.33 4 146.67 4 165 14C183.33 24 201.67 24 220 14C238.33 4 256.67 4 275 14C293.33 24 311.67 24 330 14C348.33 4 366.67 4 385 14C403.33 24 421.67 24 440 14V24H0Z"/></svg>
+          <svg viewBox="0 0 440 24" preserveAspectRatio="none"><path fill="url(#waveGrad)" d="M0 14C18.33 4 36.67 4 55 14C73.33 24 91.67 24 110 14C128.33 4 146.67 4 165 14C183.33 24 201.67 24 220 14C238.33 4 256.67 4 275 14C293.33 24 311.67 24 330 14C348.33 4 366.67 4 385 14C403.33 24 421.67 24 440 14V24H0Z"/></svg>
+        </div>
+        <div class="wave-body"></div>
+      </div>
+      <div class="wave-bubbles"><i></i><i></i><i></i></div>
+    </div>
+    <p class="wave-caption"><span id="waveSection">Overview</span><span>Scroll to fill</span></p>
   </section>
 
-  <section class="section">
-    <div class="section-title">What's inside</div>
-    <div class="feature-grid">
-      <div class="feature-card">
-        <h3>Classes</h3>
-        <p>A clean weekly view of your schedule, built to be scanned in a few seconds between periods.</p>
-      </div>
-      <div class="feature-card">
-        <h3>Deadlines</h3>
-        <p>Every assignment and due date in one place, sorted by what actually matters this week.</p>
-      </div>
-      <div class="feature-card">
-        <h3>Focus</h3>
-        <p>A distraction-free mode for sitting down and getting through a task without the noise.</p>
-      </div>
-      <div class="feature-card">
-        <h3>Pomodoro</h3>
-        <p>A timer built into the same visual language as the rest of the app — no separate tool needed.</p>
+  <div class="side-bottom">
+    <div class="tone-row">
+      <span class="overline">Tone</span>
+      <div class="seed-picker" role="group" aria-label="Material You colour tone">
+        <button class="seed-dot is-active" type="button" data-seed-pick="violet" aria-label="Violet tone" aria-pressed="true"></button>
+        <button class="seed-dot" type="button" data-seed-pick="teal" aria-label="Teal tone" aria-pressed="false"></button>
+        <button class="seed-dot" type="button" data-seed-pick="rose" aria-label="Rose tone" aria-pressed="false"></button>
+        <button class="seed-dot" type="button" data-seed-pick="amber" aria-label="Amber tone" aria-pressed="false"></button>
       </div>
     </div>
-  </section>
+    <div class="side-actions">
+      <button class="chip chip--tonal chip--sm" type="button" data-action="toggle-theme" aria-label="Switch to dark theme">
+        <svg class="icon icon-moon" aria-hidden="true"><use href="#i-moon"/></svg>
+        <svg class="icon icon-sun" aria-hidden="true"><use href="#i-sun"/></svg>
+        <span>Theme</span>
+      </button>
+      <a class="chip chip--outlined chip--sm" href="https://github.com/Tudustech-hub" target="_blank" rel="noopener">
+        <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>
+        <span>GitHub</span>
+      </a>
+    </div>
+  </div>
+</aside>
 
-  <section class="section">
-    <div class="section-title">Status</div>
-    <p class="body-text">The web version is built and usable. A dedicated Android version is currently in progress.</p>
-  </section>
+<header class="mobile-bar">
+  <div class="mobile-bar-row">
+    <a class="mobile-brand" href="../index.html" aria-label="Tudustech home">
+      <span class="brand-mark"><svg aria-hidden="true"><use href="#i-sparkle"/></svg></span>
+      <span class="brand-name">tudus<span>tech</span></span>
+    </a>
+    <div class="mobile-actions">
+      <button class="icon-btn" type="button" data-action="cycle-seed" aria-label="Change tone. Current tone: Violet">
+        <svg class="icon" aria-hidden="true"><use href="#i-palette"/></svg>
+      </button>
+      <button class="icon-btn" type="button" data-action="toggle-theme" aria-label="Switch to dark theme">
+        <svg class="icon icon-moon" aria-hidden="true"><use href="#i-moon"/></svg>
+        <svg class="icon icon-sun" aria-hidden="true"><use href="#i-sun"/></svg>
+      </button>
+      <a class="icon-btn" href="https://github.com/Tudustech-hub" target="_blank" rel="noopener" aria-label="Tudustech on GitHub">
+        <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>
+      </a>
+    </div>
+  </div>
+  <div class="mobile-progress" aria-hidden="true">
+    <div class="mobile-progress-fill" id="mobileFill">
+      <svg viewBox="0 0 240 8" preserveAspectRatio="none"><path fill="currentColor" d="M0 5C10 1 20 1 30 5S50 9 60 5S80 1 90 5S110 9 120 5S140 1 150 5S170 9 180 5S200 1 210 5S230 9 240 5V8H0Z"/></svg>
+    </div>
+  </div>
+</header>
 
-  <footer>
-    <span>Tudustech © 2026</span>
+<div class="page">
+  <main id="main" class="content app-page">
 
-  </footer>
+    <section id="overview" class="section app-hero" data-section="overview" data-section-title="Overview">
+      <div class="app-hero-copy" data-reveal>
+        <nav class="crumbs" aria-label="Breadcrumb">
+          <a href="../index.html#apps">Apps</a><span aria-hidden="true">/</span><span aria-current="page">ClassDeck</span>
+        </nav>
+        <div class="tag-row">
+          <span class="status-chip"><i></i>In progress</span>
+          <span class="platform-chip"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>Web + Android</span>
+        </div>
+        <h1>ClassDeck</h1>
+        <p class="hero-lead">A student productivity app built around the things that actually eat your time: classes, deadlines, and the discipline to sit down and focus.</p>
+        <div class="tag-row" aria-label="Features at a glance">
+          <span class="tag-chip">Classes</span>
+          <span class="tag-chip">Deadlines</span>
+          <span class="tag-chip">Focus mode</span>
+          <span class="tag-chip">Pomodoro</span>
+        </div>
+        <div class="chip-row">
+          <a class="chip chip--primary" href="../index.html#apps">
+            <svg class="icon" aria-hidden="true"><use href="#i-arrow-l"/></svg>
+            <span>All apps</span>
+          </a>
+          <a class="chip chip--outlined" href="https://discord.gg/QfGAMFuEYp" target="_blank" rel="noopener">
+            <svg class="icon" aria-hidden="true"><use href="#i-discord"/></svg>
+            <span>Join Discord</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="app-hero-art" data-reveal style="--i: 1">
+        <svg viewBox="0 0 360 190" role="img" aria-label="ClassDeck weekly schedule and pomodoro timer preview">
+          <circle cx="30" cy="100" r="20" fill="var(--md-sys-color-primary)" opacity=".14"/>
+          <circle cx="334" cy="158" r="28" fill="var(--md-sys-color-tertiary)" opacity=".14"/>
+          <g transform="rotate(-3 180 95)">
+            <rect x="36" y="24" width="286" height="146" rx="26" fill="var(--md-sys-color-surface-container-lowest)" stroke="var(--md-sys-color-outline-variant)" stroke-width="1.2"/>
+            <circle cx="62" cy="50" r="9" fill="var(--md-sys-color-primary)"/>
+            <rect x="79" y="42" width="78" height="10" rx="5" fill="var(--md-sys-color-on-surface)" opacity=".82"/>
+            <rect x="79" y="56" width="46" height="6" rx="3" fill="var(--md-sys-color-on-surface-variant)" opacity=".45"/>
+            <rect x="260" y="43" width="46" height="16" rx="8" fill="var(--md-sys-color-primary-container)"/>
+            <g font-family="Roboto, Arial, sans-serif" font-size="7.5" font-weight="700" fill="var(--md-sys-color-on-surface-variant)" text-anchor="middle" opacity=".8">
+              <text x="75" y="82">MON</text><text x="117" y="82">TUE</text><text x="159" y="82">WED</text><text x="201" y="82">THU</text><text x="243" y="82">FRI</text><text x="285" y="82">SAT</text>
+            </g>
+            <rect x="60" y="89" width="30" height="28" rx="9" fill="var(--md-sys-color-primary-container)"/>
+            <rect x="102" y="98" width="30" height="34" rx="9" fill="var(--md-sys-color-secondary-container)"/>
+            <rect x="144" y="89" width="30" height="45" rx="9" fill="var(--md-sys-color-tertiary-container)"/>
+            <rect x="186" y="104" width="30" height="25" rx="9" fill="var(--md-sys-color-secondary-container)"/>
+            <rect x="228" y="89" width="30" height="36" rx="9" fill="var(--md-sys-color-primary)"/>
+            <rect x="270" y="98" width="30" height="30" rx="9" fill="var(--md-sys-color-tertiary-container)"/>
+            <rect x="67" y="96" width="16" height="4" rx="2" fill="var(--md-sys-color-on-primary-container)" opacity=".55"/>
+            <rect x="109" y="105" width="16" height="4" rx="2" fill="var(--md-sys-color-on-secondary-container)" opacity=".5"/>
+            <rect x="151" y="96" width="16" height="4" rx="2" fill="var(--md-sys-color-on-tertiary-container)" opacity=".55"/>
+            <rect x="193" y="111" width="16" height="4" rx="2" fill="var(--md-sys-color-on-secondary-container)" opacity=".5"/>
+            <rect x="235" y="96" width="16" height="4" rx="2" fill="var(--md-sys-color-on-primary)" opacity=".75"/>
+            <rect x="277" y="105" width="16" height="4" rx="2" fill="var(--md-sys-color-on-tertiary-container)" opacity=".55"/>
+            <rect x="60" y="142" width="142" height="8" rx="4" fill="var(--md-sys-color-surface-container-high)"/>
+            <rect x="60" y="154" width="92" height="6" rx="3" fill="var(--md-sys-color-surface-container-high)"/>
+          </g>
+          <g>
+            <rect x="246" y="6" width="100" height="34" rx="17" fill="var(--md-sys-color-tertiary)" stroke="var(--md-sys-color-surface-container-lowest)" stroke-width="2"/>
+            <circle cx="265" cy="23" r="7" fill="none" stroke="var(--md-sys-color-on-tertiary)" stroke-width="2"/>
+            <path d="M265 19v4l2.6 1.8" fill="none" stroke="var(--md-sys-color-on-tertiary)" stroke-width="2" stroke-linecap="round"/>
+            <text x="280" y="27" font-family="Roboto, Arial, sans-serif" font-size="12" font-weight="700" fill="var(--md-sys-color-on-tertiary)">25:00</text>
+          </g>
+          <path d="M24 46l2 5 5 2-5 2-2 5-2-5-5-2 5-2z" fill="var(--md-sys-color-primary)" opacity=".65"/>
+          <path d="M338 78l1.6 4 4 1.6-4 1.6-1.6 4-1.6-4-4-1.6 4-1.6z" fill="var(--md-sys-color-tertiary)" opacity=".7"/>
+        </svg>
+      </div>
+    </section>
+
+    <section id="inside" class="section" data-section="inside" data-section-title="What's inside">
+      <header class="section-head" data-reveal>
+        <div>
+          <p class="overline">01 — What's inside</p>
+          <h2>Built to keep you ahead.</h2>
+          <p class="section-lead">Four pieces that work together, so nothing slips through the week.</p>
+        </div>
+        <span class="count-chip">04 features</span>
+      </header>
+
+      <div class="feature-grid">
+        <article class="feature-card" style="--i: 0">
+          <span class="feature-icon" aria-hidden="true"><svg class="icon"><use href="#i-calendar"/></svg></span>
+          <h3>Classes</h3>
+          <p>A clean weekly view of your schedule, built to be scanned in a few seconds between periods.</p>
+        </article>
+        <article class="feature-card" style="--i: 1">
+          <span class="feature-icon" aria-hidden="true"><svg class="icon"><use href="#i-check"/></svg></span>
+          <h3>Deadlines</h3>
+          <p>Every assignment and due date in one place, sorted by what actually matters this week.</p>
+        </article>
+        <article class="feature-card" style="--i: 2">
+          <span class="feature-icon" aria-hidden="true"><svg class="icon"><use href="#i-target"/></svg></span>
+          <h3>Focus</h3>
+          <p>A distraction-free mode for sitting down and getting through a task without the noise.</p>
+        </article>
+        <article class="feature-card" style="--i: 3">
+          <span class="feature-icon" aria-hidden="true"><svg class="icon"><use href="#i-timer"/></svg></span>
+          <h3>Pomodoro</h3>
+          <p>A timer built into the same visual language as the rest of the app — no separate tool needed.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="status" class="section" data-section="status" data-section-title="Status">
+      <div class="status-layout">
+        <article class="status-panel" data-reveal>
+          <p class="overline">02 — Status</p>
+          <h2>Where it stands</h2>
+          <p>The web version is built and usable. A dedicated Android version is currently in progress.</p>
+          <div class="status-list">
+            <span class="status-chip"><i></i>Web version · Ready</span>
+            <span class="status-chip status-chip--muted"><i></i>Android app · In progress</span>
+          </div>
+          <div class="status-wave" aria-hidden="true">
+            <svg viewBox="0 0 2880 44" preserveAspectRatio="none">
+              <g transform="translate(0 8)"><path class="sw-back" d="M0 24C120 6 240 6 360 24S600 42 720 24S960 6 1080 24S1320 42 1440 24S1680 6 1800 24S2040 42 2160 24S2400 6 2520 24S2760 42 2880 24V44H0Z"/></g>
+              <path class="sw-front" d="M0 24C120 6 240 6 360 24S600 42 720 24S960 6 1080 24S1320 42 1440 24S1680 6 1800 24S2040 42 2160 24S2400 6 2520 24S2760 42 2880 24V44H0Z"/>
+            </svg>
+          </div>
+        </article>
+
+        <a class="next-card" href="wallet.html" data-reveal style="--i: 1">
+          <p class="overline">Next up</p>
+          <h3>Wallet</h3>
+          <p>A personal expense tracker with multi-wallet, multi-currency and recurring income built in.</p>
+          <span class="chip">
+            <span>View Wallet</span>
+            <svg class="icon icon--shift" aria-hidden="true"><use href="#i-arrow-r"/></svg>
+          </span>
+          <svg class="next-spark" viewBox="0 0 64 64" aria-hidden="true"><use href="#i-sparkle"/></svg>
+        </a>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="wave-divider" aria-hidden="true">
+        <svg viewBox="0 0 2880 44" preserveAspectRatio="none">
+          <g transform="translate(0 8)"><path class="wd-back" d="M0 24C120 6 240 6 360 24S600 42 720 24S960 6 1080 24S1320 42 1440 24S1680 6 1800 24S2040 42 2160 24S2400 6 2520 24S2760 42 2880 24V44H0Z"/></g>
+          <path class="wd-front" d="M0 24C120 6 240 6 360 24S600 42 720 24S960 6 1080 24S1320 42 1440 24S1680 6 1800 24S2040 42 2160 24S2400 6 2520 24S2760 42 2880 24V44H0Z"/>
+        </svg>
+      </div>
+      <div class="footer-inner">
+        <span class="footer-brand"><span class="brand-mark" aria-hidden="true"><svg><use href="#i-sparkle"/></svg></span>Tudustech © 2026</span>
+        <span class="footer-meta">
+          <span>ClassDeck</span><span class="footer-dot" aria-hidden="true"></span>
+          <span>Built with Material You</span>
+        </span>
+        <a class="chip chip--tonal chip--sm" href="#overview">
+          <svg class="icon" aria-hidden="true"><use href="#i-arrow-u"/></svg>
+          <span>Back to top</span>
+        </a>
+      </div>
+    </footer>
+  </main>
+
+  <nav class="bottom-nav" aria-label="Mobile navigation">
+    <a class="bottom-item is-active" href="#overview" data-nav="overview" aria-current="location"><svg class="icon" aria-hidden="true"><use href="#i-home"/></svg><span>Overview</span></a>
+    <a class="bottom-item" href="#inside" data-nav="inside"><svg class="icon" aria-hidden="true"><use href="#i-apps"/></svg><span>Inside</span></a>
+    <a class="bottom-item" href="#status" data-nav="status"><svg class="icon" aria-hidden="true"><use href="#i-code"/></svg><span>Status</span></a>
+    <a class="bottom-item" href="../index.html#apps"><svg class="icon" aria-hidden="true"><use href="#i-arrow-l"/></svg><span>All apps</span></a>
+  </nav>
 </div>
 
 </body>

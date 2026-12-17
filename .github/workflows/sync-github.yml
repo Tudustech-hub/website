@@ -1,0 +1,49 @@
+name: Sync GitHub profile
+
+on:
+  schedule:
+    # Refresh the committed snapshot and avatar every day at 05:17 UTC.
+    - cron: '17 5 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/sync-github.mjs'
+      - '.github/workflows/sync-github.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: github-profile-sync
+  cancel-in-progress: true
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the site
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Refresh profile, stats, repositories and avatar
+        run: node scripts/sync-github.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USER: Tudustech-hub
+
+      - name: Commit changes when the profile changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/github.json assets/github-avatar.jpg
+          if git diff --cached --quiet; then
+            echo "GitHub profile is already in sync."
+          else
+            git commit -m "chore: sync GitHub profile snapshot"
+            git push
+          fi

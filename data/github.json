@@ -1,0 +1,160 @@
+{
+  "synced_at": "2026-12-17T22:10:52.887Z",
+  "user": {
+    "login": "Tudustech-hub",
+    "name": "Tudustech",
+    "avatar_url": "https://avatars.githubusercontent.com/u/300129218?v=4",
+    "avatar_local": "assets/github-avatar.jpg",
+    "html_url": "https://github.com/Tudustech-hub",
+    "bio": "",
+    "blog": "tudustech",
+    "location": "",
+    "public_repos": 10,
+    "followers": 1,
+    "following": 0,
+    "created_at": "2026-07-05T13:38:40Z",
+    "updated_at": "2026-12-05T13:39:55Z"
+  },
+  "stats": {
+    "repos": 10,
+    "stars": 1,
+    "followers": 1,
+    "following": 0
+  },
+  "repos": [
+    {
+      "name": "tudustech-hub",
+      "html_url": "https://github.com/Tudustech-hub/tudustech-hub",
+      "description": "",
+      "language": "JavaScript",
+      "stars": 1,
+      "forks": 0,
+      "homepage": "",
+      "topics": [],
+      "archived": false,
+      "pushed_at": "2026-12-11T07:39:26Z",
+      "updated_at": "2026-12-09T07:33:40Z"
+    },
+    {
+      "name": "Autorestudio",
+      "html_url": "https://github.com/Tudustech-hub/Autorestudio",
+      "description": "READMEs that look like you meant it.",
+      "language": "HTML",
+      "stars": 0,
+      "forks": 0,
+      "homepage": "",
+      "topics": [],
+      "archived": false,
+      "pushed_at": "2026-12-09T08:57:52Z",
+      "updated_at": "2026-12-09T07:57:22Z"
+    },
+    {
+      "name": "ReShoot",
+      "html_url": "https://github.com/Tudustech-hub/ReShoot",
+      "description": "A game where turrets shoots different types of bouncy balls at you, like tennis, translucent, bowling and slime balls!",
+      "language": "GDScript",
+      "stars": 0,
+      "forks": 0,
+      "homepage": "https://tudustech-hub.github.io/ReShoot/",
+      "topics": [
+        "game",
+        "game-development",
+        "godot"
+      ],
+      "archived": false,
+      "pushed_at": "2026-11-14T18:10:47Z",
+      "updated_at": "2026-11-14T18:11:49Z"
+    },
+    {
+      "name": "TuBo",
+      "html_url": "https://github.com/Tudustech-hub/TuBo",
+      "description": "Tubo is a easy to use mini esp32 with built in battery charger and easy to use pins!",
+      "language": "C++",
+      "stars": 0,
+      "forks": 0,
+      "homepage": "",
+      "topics": [],
+      "archived": false,
+      "pushed_at": "2026-10-31T21:49:31Z",
+      "updated_at": "2026-10-31T21:49:35Z"
+    },
+    {
+      "name": "Keyo",
+      "html_url": "https://github.com/Tudustech-hub/Keyo",
+      "description": "Keyo is a macropad for everything",
+      "language": "C++",
+      "stars": 0,
+      "forks": 0,
+      "homepage": "",
+      "topics": [],
+      "archived": false,
+      "pushed_at": "2026-10-30T19:48:58Z",
+      "updated_at": "2026-10-30T19:49:01Z"
+    },
+    {
+      "name": "PiVot",
+      "html_url": "https://github.com/Tudustech-hub/PiVot",
+      "description": "",
+      "language": "",
+      "stars": 0,
+      "forks": 0,
+      "homepage": "",
+      "topics": [],
+      "archived": false,
+      "pushed_at": "2026-10-05T08:34:37Z",
+      "updated_at": "2026-10-05T08:34:40Z"
+    },
+    {
+      "name": "TuOS",
+      "html_url": "https://github.com/Tudustech-hub/TuOS",
+      "description": "",
+      "language": "CSS",
+      "stars": 0,
+      "forks": 0,
+      "homepage": "",
+      "topics": [],
+      "archived": false,
+      "pushed_at": "2026-09-30T07:19:56Z",
+      "updated_at": "2026-09-30T07:20:00Z"
+    },
+    {
+      "name": "systembot",
+      "html_url": "https://github.com/Tudustech-hub/systembot",
+      "description": "",
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "homepage": "",
+      "topics": [],
+      "archived": false,
+      "pushed_at": "2026-08-30T21:00:50Z",
+      "updated_at": "2026-08-30T21:01:15Z"
+    },
+    {
+      "name": "website",
+      "html_url": "https://github.com/Tudustech-hub/website",
+      "description": "",
+      "language": "HTML",
+      "stars": 0,
+      "forks": 0,
+      "homepage": "",
+      "topics": [],
+      "archived": false,
+      "pushed_at": "2026-08-28T11:38:30Z",
+      "updated_at": "2026-08-28T11:40:24Z"
+    },
+    {
+      "name": "classdeck-legal",
+      "html_url": "https://github.com/Tudustech-hub/classdeck-legal",
+      "description": "",
+      "language": "HTML",
+      "stars": 0,
+      "forks": 0,
+      "homepage": "",
+      "topics": [],
+      "archived": false,
+      "pushed_at": "2026-08-23T17:49:55Z",
+      "updated_at": "2026-08-23T17:50:00Z"
+    }
+  ]
+}
